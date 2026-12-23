@@ -1,0 +1,23 @@
+psql -U postgres -h localhost -p 5432
+
+"C:\Program Files\PostgreSQL\19\bin\psql.exe" -U postgres -h localhost
+
+---
+
+CREATE DATABASE drfdb;
+
+CREATE USER drfdb_user WITH PASSWORD 'yourpassword';
+
+ALTER ROLE drfdb_user SET client_encoding TO 'utf8';
+
+ALTER ROLE drfdb_user SET timezone TO 'UTC';
+
+GRANT ALL PRIVILEGES ON DATABASE drfdb TO drfdb_user;
+
+\c drfdb
+
+GRANT ALL ON SCHEMA public TO drfdb_user;
+
+---
+
+"C:\Program Files\PostgreSQL\19\bin\psql.exe" -U drfdb_user -h localhost -p 5432 -d drfdb

@@ -1,0 +1,12 @@
+[project]
+name = "u-m"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "django>=6.1.4",
+    "django-environ>=0.14.0",
+    "django-types>=0.25.0",
+    "djangorestframework>=3.18.3",
+    "psycopg[binary]>=3.3.10",
+    "ruff>=0.17.8",
+]
